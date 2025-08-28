@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hw5</title>
+    <style>
+  .scroll-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 10px;
+    border: 2px solid #ccc;
+    width: 830px;
+    height: 200px;
+    flex-direction: row; 
+    overflow-y: auto;         
+    scroll-snap-type: y mandatory;
+  }
+
+  .scroll-container img {
+    flex: 0 0 auto;
+    width: 150px;
+    height: 290px;
+    object-fit: cover;
+    scroll-snap-align: start;
+    border-radius: 15px;
+  }
+
+</style>
+</head>
+
+<body>
+    <div class="scroll-container">
+        <img src="image/flower.jpg" alt="flower1">
+        <img src="image/flower1.jpg" alt="flower2">
+        <img src="image/flower2.jpg" alt="flower3">
+        <img src="image/flower3.jpg" alt="flower4">
+        <img src="image/flower4.jpg" alt="flower5">
+    </div>
+</body>
+
+</html>

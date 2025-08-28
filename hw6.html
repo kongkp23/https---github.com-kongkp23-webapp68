@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hw6</title>
+    <style>
+        form {
+            border: 2px solid gold;
+            padding: 16px;
+            background: #ffffff;
+        }
+
+        form:focus-within {
+            border-color: gold;
+            background: rgb(255, 251, 231);
+        }
+
+        input {
+            padding: 6px;
+            margin-bottom: 5px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+
+        input[type="text"] {
+            margin-left: 12px;
+        }
+
+        input[type="password"] {
+            margin-left: 15px;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <form>
+        <label>Username: <input type="text" name="username"></label>
+        <br>
+        <label>Password: <input type="password" name="password"></label>
+    </form>
+</body>
+
+</html>

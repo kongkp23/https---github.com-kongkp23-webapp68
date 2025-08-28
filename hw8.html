@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hw8</title>
+    <style>
+    .menu {
+      position: relative;
+      display: inline-block;
+    }
+
+    .menu-button {
+      width: 100px;
+      height: 120px;
+      background: violet;
+      cursor: pointer;
+    }
+
+    .menu-content {
+      display: none;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      background: white;
+      border: 1px solid #ccc;
+      min-width: 150px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .menu-content a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: black;
+    }
+
+    .menu-content a:hover {
+      background: #f0f0f0;
+    }
+
+    .menu:hover .menu-content,
+    .menu:focus-within .menu-content {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+    <div class="menu">
+    <div class="menu-button"></div>
+    <div class="menu-content">
+      <a href="#">Menu 1</a>
+      <a href="#">Menu 2</a>
+      <a href="#">Menu 3</a>
+    </div>
+  </div>
+</body>
+</html>

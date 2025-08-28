@@ -1,0 +1,13 @@
+
+
+aside{
+    float: right;
+    margin-right: 50px;
+}
+
+img {
+    width: 350px;
+    height: 370px;
+    border: 2px solid black;
+    border-radius: 50%;
+}

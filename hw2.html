@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hw2</title>
+    <style>
+        .image-container {
+            position: relative;
+            width: 180px;
+            height: 180px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .text-overlay {
+            width: 160px;
+            height: 20px;
+            font-size: 20px;
+            text-align: center;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="image-container"><b>Preview:</b><br>
+        <img src="image/flower.jpg" alt="รูปภาพ">
+        <div class="text-overlay">Hello, World</div>
+    </div>
+</body>
+
+</html>
